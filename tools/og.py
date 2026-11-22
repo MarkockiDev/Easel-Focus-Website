@@ -18,6 +18,9 @@ import tempfile
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, os.path.join(ROOT, "tools"))
 CHROME = "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome"
+# Cards drawn by hand, not from page text: skipped unless named (`og.py en`).
+# en: the Easel 1.3 announcement (Easel app repo, docs/marketing/twitter-1.3).
+HANDMADE = {"en"}
 
 LANGS = [("en", "en-us"), ("pl", "pl-pl"), ("es", "es-es"), ("fr", "fr-fr"), ("zh-Hans", "zh-cn"),
          ("hi", "en-us"), ("ja", "ja-jp"), ("ko", "ko-kr"), ("pt-BR", "pt-br")]
@@ -146,6 +149,9 @@ if __name__ == "__main__":
     try:
         for code, badge in LANGS:
             if only and code not in only:
+                continue
+            if code in HANDMADE and code not in only:
+                print(f"skip {code}: hand-made card")
                 continue
             print(render(code, badge, tmp))
     finally:

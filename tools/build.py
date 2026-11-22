@@ -29,7 +29,7 @@ FEEDBACK = "https://markockidev.canny.io/easel"
 MAKER = "https://markockiadam.com"
 EMAIL = "adam@easelfocus.app"
 UPDATED_ISO = "2026-11-17"
-VERSION = "6"   # bump to bust browser caches of css/js
+VERSION = "7"   # bump to bust browser caches of css/js
 
 # code, folder, html lang / hreflang, Apple badge locale
 LANGS = [
