@@ -53,7 +53,7 @@
  "faq_h1": "Easelについてのよくある質問",
  "faq_lede": "名画が現れる集中タイマーについて、よく寄せられる質問をまとめました。作品、セッション、ポモドーロ、連続記録、ウィジェット、プライバシーなど。手順を知りたいときは<a href=\"{l}guides/\">ガイド</a>をご覧ください。",
  "faq_still_label": "ほかにも気になることがあれば",
- "faq_still_html": "<p><a href=\"mailto:adam@easelfocus.app\">adam@easelfocus.app</a>までメールいただくか、<a href=\"https://markockidev.canny.io/easel\">フィードバックボード</a>でお尋ねください。</p>",
+ "faq_still_html": "<p><a href=\"mailto:adam@easelfocus.app\">adam@easelfocus.app</a>までメールいただくか、<a href=\"https://give-feedback-to-adam.canny.io/easel\">フィードバックボード</a>でお尋ねください。</p>",
  "privacy_title": "プライバシーポリシー · Easel：集中タイマー＆アート",
  "privacy_description": "Easelのプライバシーポリシー。集中の履歴はお使いのデバイスに保存されます。匿名の利用統計とクラッシュレポート（PostHog EU）、メトロポリタン美術館の作品について。広告なし、トラッキングなし、データの販売なし。",
  "privacy_og_title": "Easelのプライバシーポリシー",

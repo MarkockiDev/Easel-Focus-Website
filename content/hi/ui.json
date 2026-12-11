@@ -53,7 +53,7 @@
  "faq_h1": "Easel के बारे में सवाल",
  "faq_lede": "चित्र प्रकट करने वाले फ़ोकस टाइमर के बारे में लोग जो कुछ पूछते हैं: चित्र, सत्र, पोमोडोरो, लय, विजेट, गोपनीयता और भी बहुत कुछ। क़दम-दर-क़दम मदद के लिए <a href=\"{l}guides/\">गाइड</a> देखें।",
  "faq_still_label": "अब भी कोई सवाल है?",
- "faq_still_html": "<p><a href=\"mailto:adam@easelfocus.app\">adam@easelfocus.app</a> पर लिखें या <a href=\"https://markockidev.canny.io/easel\">सुझाव बोर्ड</a> पर पूछें।</p>",
+ "faq_still_html": "<p><a href=\"mailto:adam@easelfocus.app\">adam@easelfocus.app</a> पर लिखें या <a href=\"https://give-feedback-to-adam.canny.io/easel\">सुझाव बोर्ड</a> पर पूछें।</p>",
  "privacy_title": "गोपनीयता नीति · Easel: Focus Timer & Art",
  "privacy_description": "Easel की गोपनीयता नीति: आपका एकाग्रता इतिहास आपके डिवाइस पर रहता है; गुमनाम उपयोग आँकड़े और क्रैश रिपोर्ट (PostHog EU); चित्र The Met से; न विज्ञापन, न ट्रैकिंग, न बिक्री।",
  "privacy_og_title": "Easel गोपनीयता नीति",

@@ -25,7 +25,7 @@ import re
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 BASE = "https://easelfocus.app/"
 APP = "https://apps.apple.com/app/id6793262483"
-FEEDBACK = "https://markockidev.canny.io/easel"
+FEEDBACK = "https://give-feedback-to-adam.canny.io/easel"
 MAKER = "https://markockiadam.com"
 EMAIL = "adam@easelfocus.app"
 UPDATED_ISO = "2026-11-17"

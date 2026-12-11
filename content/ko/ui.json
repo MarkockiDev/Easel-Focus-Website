@@ -53,7 +53,7 @@
  "faq_h1": "Easel에 대해 자주 묻는 질문",
  "faq_lede": "명화가 드러나는 집중 타이머에 대해 사람들이 묻는 모든 것: 작품, 세션, 뽀모도로, 연속 기록, 위젯, 개인정보 등. 단계별 도움말은 <a href=\"{l}guides/\">가이드</a>를 확인하세요.",
  "faq_still_label": "아직 궁금한 점이 있나요?",
- "faq_still_html": "<p><a href=\"mailto:adam@easelfocus.app\">adam@easelfocus.app</a>로 메일을 보내거나 <a href=\"https://markockidev.canny.io/easel\">의견 게시판</a>에 물어보세요.</p>",
+ "faq_still_html": "<p><a href=\"mailto:adam@easelfocus.app\">adam@easelfocus.app</a>로 메일을 보내거나 <a href=\"https://give-feedback-to-adam.canny.io/easel\">의견 게시판</a>에 물어보세요.</p>",
  "privacy_title": "개인정보 처리방침 · Easel: 집중 타이머 & 명화",
  "privacy_description": "Easel 개인정보 처리방침: 집중 기록은 기기에만 저장됩니다. 익명 사용 통계와 충돌 보고서(PostHog EU), 메트로폴리탄 미술관의 작품. 광고, 추적, 판매가 없습니다.",
  "privacy_og_title": "Easel 개인정보 처리방침",

@@ -53,7 +53,7 @@
  "faq_h1": "Preguntas sobre Easel",
  "faq_lede": "Todo lo que la gente pregunta sobre el temporizador de concentración que revela una pintura: las pinturas, las sesiones, el Pomodoro, las rachas, los widgets, la privacidad y más. Si buscas ayuda paso a paso, consulta las <a href=\"{l}guides/\">guías</a>.",
  "faq_still_label": "¿Aún tienes dudas?",
- "faq_still_html": "<p>Escribe a <a href=\"mailto:adam@easelfocus.app\">adam@easelfocus.app</a> o pregunta en el <a href=\"https://markockidev.canny.io/easel\">tablón de ideas</a>.</p>",
+ "faq_still_html": "<p>Escribe a <a href=\"mailto:adam@easelfocus.app\">adam@easelfocus.app</a> o pregunta en el <a href=\"https://give-feedback-to-adam.canny.io/easel\">tablón de ideas</a>.</p>",
  "privacy_title": "Política de privacidad · Easel: Focus Timer & Art",
  "privacy_description": "Política de privacidad de Easel: tu historial de concentración se queda en tu dispositivo; estadísticas de uso anónimas e informes de fallos (PostHog UE); pinturas de The Met; sin anuncios, sin rastreo y sin venta de datos.",
  "privacy_og_title": "Política de privacidad de Easel",
