@@ -29,7 +29,16 @@ FEEDBACK = "https://give-feedback-to-adam.canny.io/easel"
 MAKER = "https://markockiadam.com"
 EMAIL = "adam@easelfocus.app"
 UPDATED_ISO = "2026-11-17"
-VERSION = "7"   # bump to bust browser caches of css/js
+VERSION = "8"   # bump to bust browser caches of css/js
+
+# Adam's other projects, shown in the footer: name, link, icon in assets/img/also/
+ALSO = [
+    ("Moss", "https://markockidev.github.io/Moss-Website/", "moss"),
+    ("BookWorm", "https://ilovebookworm.com/", "bookworm"),
+    ("Warashi", "https://warashi.app/", "warashi"),
+    ("One Tool", "https://markockiadam.github.io/One-Tool/", "one-tool"),
+    ("Adam", MAKER + "/", "adam"),
+]
 
 # code, folder, html lang / hreflang, Apple badge locale
 LANGS = [
@@ -156,6 +165,9 @@ def header(L, p, l, rel, current, ui):
 
 
 def footer(L, p, l, ui):
+    also = "".join(f"""
+        <a{' class="me"' if icon == "adam" else ""} href="{url}"><img src="{p}assets/img/also/{icon}.webp" width="56" height="56" alt="" loading="lazy">{name}</a>"""
+                   for name, url, icon in ALSO)
     return f"""  <footer>
     <div class="wrap">
       <div class="row">
@@ -167,8 +179,10 @@ def footer(L, p, l, ui):
           <a href="{l}privacy/">{e(ui["footer_privacy"])}</a>
           <a href="{FEEDBACK}">{e(ui["footer_feedback"])}</a>
           <a href="mailto:{EMAIL}">{e(ui["footer_contact"])}</a>
-          <a href="{MAKER}">{e(ui["footer_maker"])}</a>
         </nav>
+      </div>
+      <div class="also">
+        <p>{e(ui["footer_also"])}</p>{also}
       </div>
       <p class="fine">{e(ui["fine"])}</p>
     </div>

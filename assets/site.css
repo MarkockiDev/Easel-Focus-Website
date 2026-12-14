@@ -229,6 +229,18 @@ footer nav a { text-decoration: none; color: var(--ink); }
 footer nav a:hover { text-decoration: underline; }
 footer .fine { margin-top: var(--s5); max-width: 52rem; font-size: .75rem; line-height: 1.6; }
 
+/* Adam's other projects, like apps on a Home Screen */
+.also { display: flex; flex-wrap: wrap; justify-content: center; gap: 14px 30px; margin: var(--s6) 0 var(--s5); }
+.also p { flex-basis: 100%; max-width: none; margin: 0; text-align: center; font-size: 14px; color: var(--ink-soft); }
+.also a { width: 68px; font-size: 13px; line-height: 18px; text-align: center; white-space: nowrap; color: var(--ink); text-decoration: none; -webkit-tap-highlight-color: transparent; }
+.also img { display: block; width: 56px; height: 56px; margin: 0 auto 8px; border-radius: 22.5%; box-shadow: 0 0 0 .5px rgba(0,0,0,.14), 0 6px 14px -6px rgba(0,0,0,.4); transition: transform .28s cubic-bezier(.2,.9,.3,1.25), box-shadow .28s; }
+.also a.me img { border-radius: 50%; }
+@media (hover: hover) { .also a:hover img { transform: translateY(-4px) scale(1.06); box-shadow: 0 0 0 .5px rgba(0,0,0,.14), 0 14px 22px -8px rgba(0,0,0,.45); } }
+.also a:active img { transform: scale(.94); transition-duration: .08s; }
+@media (max-width: 480px) { .also { column-gap: 0; justify-content: space-between; } .also a { width: 20%; font-size: 12px; } .also img { width: 52px; height: 52px; } }
+@media (max-width: 350px) { .also a { font-size: 10px; } .also img { width: 42px; height: 42px; } }
+@media (prefers-reduced-motion: reduce) { .also img, .also a:is(:hover, :active) img { transition: none; transform: none; } }
+
 /* ───────── Inner pages: guides, questions, privacy ───────── */
 .page-head { padding: var(--s7) 0 var(--s6); }
 .page-head h1 { font-size: clamp(2.3rem, 5.2vw, 3.6rem); margin-bottom: var(--s4); }
