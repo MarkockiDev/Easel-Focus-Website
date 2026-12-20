@@ -37,6 +37,7 @@ ALSO = [
     ("BookWorm", "https://ilovebookworm.com/", "bookworm"),
     ("Warashi", "https://warashi.app/", "warashi"),
     ("One Tool", "https://markockiadam.github.io/One-Tool/", "one-tool"),
+    ("LapisGo", "https://markockiadam.github.io/LapisGo/", "lapisgo"),
     ("Adam", MAKER + "/", "adam"),
 ]
 
